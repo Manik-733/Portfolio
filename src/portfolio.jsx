@@ -502,19 +502,25 @@ const Portfolio = ({ isDark, setIsDark }) => {
             } p-8 rounded-lg border ${currentTheme.border}`}
           >
             <p
+              className={`${currentTheme.secondaryText} text-base sm:text-lg leading-relaxed mb-4`}
+            >
+              I&apos;m a final-year Computing Science student at Thompson Rivers
+              University, graduating in April 2027, and I&apos;m focused on
+              security. I contribute to Fleet&apos;s open-source security repo,
+              where one of my merged PRs fixed their macOS admin report that was
+              flagging every user as an admin. I also built Threatle, a free
+              cybersecurity learning platform with scored daily rounds, topic
+              practice and an explanation on every answer.
+            </p>
+            <p
               className={`${currentTheme.secondaryText} text-base sm:text-lg leading-relaxed`}
             >
-              I’m a Computer Science student at Thompson Rivers University with
-              a strong focus on cybersecurity and cloud systems. Through co-op
-              experiences at AbCellera and SAP iXp, I’ve worked hands-on with
-              enterprise infrastructure, endpoint protection, and security
-              automation, blending technical curiosity with practical defense.
-              My work spans tools like AWS, Intune, Okta, Jamf, and SentinelOne,
-              and I’m constantly exploring how development, infrastructure, and
-              security intersect. Whether it’s building secure applications,
-              auditing systems, or experimenting with forensics and network
-              defense, I aim to create solutions that make technology safer,
-              smarter, and more resilient.
+              As a Support Engineer Intern at SAP, I worked on SAML, HTTPS and
+              XML integrations and log analysis. Before that, as an Information
+              Technology Intern at AbCellera, I managed Okta and Google Admin for
+              500+ users and worked with Intune, Jamf, Automox, SentinelOne and
+              HoxHunt. I hold CompTIA Security+ and AWS
+              Solutions Architect Associate.
             </p>
           </div>
         </div>
