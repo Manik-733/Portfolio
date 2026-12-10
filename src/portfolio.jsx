@@ -15,6 +15,7 @@ import {
   NetworkIcon,
   ExternalLinkIcon,
   ArrowRightIcon,
+  GitMergeIcon,
   MenuIcon,
   XIcon,
 } from "lucide-react";
@@ -170,6 +171,33 @@ const Portfolio = ({ isDark, setIsDark }) => {
     },
   ];
 
+  const openSource = {
+    name: "Fleet",
+    repo: "fleetdm/fleet",
+    role: "Open-Source Contributor",
+    period: "8 merged pull requests · Oct – Dec 2026",
+    summary:
+      "8 merged PRs in Fleet's open-source security repo, including a fix for their macOS admin report that was flagging every user as an admin.",
+    highlights: [
+      'Fixed the "Get local administrator accounts on macOS" report, which was flagging every user as an admin',
+      "Added macOS reports for unsigned processes and launch agents in user-writable folders",
+      "Fixed report platforms that didn't match their osquery tables, and garbled Windows paths in four MITRE report descriptions",
+      "Corrected CPE matching for Homebrew OpenVPN and the Live Server VS Code extension",
+      "Fixed GitOps documentation examples and documented the custom software icon size limit",
+    ],
+    tags: ["osquery", "macOS", "Windows", "MITRE ATT&CK", "CPE"],
+    links: [
+      {
+        label: "View merged PRs",
+        href: "https://github.com/fleetdm/fleet/pulls?q=is%3Apr+author%3AManik-733+is%3Amerged",
+      },
+      {
+        label: "macOS admin fix",
+        href: "https://github.com/fleetdm/fleet/pull/58222",
+      },
+    ],
+  };
+
   const filters = [
     { name: "all", label: "All Projects" },
     { name: "security", label: "Security" },
@@ -203,58 +231,64 @@ const Portfolio = ({ isDark, setIsDark }) => {
             {/* Logo */}
             <div className="flex items-center space-x-2 sm:space-x-3">
               <TerminalIcon size={28} className="sm:w-8 sm:h-8" />
-              <span className="text-xl sm:text-2xl lg:text-3xl font-mono whitespace-nowrap">
+              <span className="text-xl sm:text-2xl 2xl:text-3xl font-mono whitespace-nowrap">
                 Manik&apos;s Fortress
               </span>
             </div>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center space-x-5 xl:space-x-8">
+            <nav className="hidden lg:flex items-center space-x-4 xl:space-x-6 2xl:space-x-8">
               <Link
                 to="/blog"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 Blog
               </Link>
               <a
                 href="#about"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 About
               </a>
               <a
                 href="#experience"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 Experience
               </a>
               <a
+                href="#open-source"
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
+              >
+                Open Source
+              </a>
+              <a
                 href="#projects"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 Projects
               </a>
               <a
                 href="#education"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 Education
               </a>
               <a
                 href="#certifications"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 Certifications
               </a>
               <a
                 href="#skills"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 Skills
               </a>
               <a
                 href="#contact"
-                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base 2xl:text-lg whitespace-nowrap ${currentTheme.hover} transition-colors`}
               >
                 Contact
               </a>
@@ -294,6 +328,13 @@ const Portfolio = ({ isDark, setIsDark }) => {
                   className={`text-lg ${currentTheme.hover} transition-colors py-2 px-4 rounded-md ${currentTheme.cardBg}`}
                 >
                   Experience
+                </a>
+                <a
+                  href="#open-source"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`text-lg ${currentTheme.hover} transition-colors py-2 px-4 rounded-md ${currentTheme.cardBg}`}
+                >
+                  Open Source
                 </a>
                 <a
                   href="#projects"
@@ -358,7 +399,8 @@ const Portfolio = ({ isDark, setIsDark }) => {
               className={`text-sm sm:text-base lg:text-lg ${currentTheme.secondaryText} max-w-2xl leading-relaxed mx-auto lg:mx-0 mb-6 sm:mb-8`}
             >
               I&apos;m a Computing Science student with experience at SAP and
-              AbCellera, working across identity, authentication, cloud
+              AbCellera and 8 merged PRs in Fleet&apos;s open-source security
+              repo, working across identity, authentication, cloud
               security, and security operations. I like understanding how
               systems fail, automating the repetitive parts, and building
               security into systems from the start.
@@ -531,6 +573,87 @@ const Portfolio = ({ isDark, setIsDark }) => {
                 </div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Open Source Section */}
+      <section
+        id="open-source"
+        className="py-16 sm:py-24 lg:py-32 px-4 sm:px-6 lg:px-8"
+      >
+        <div className="container mx-auto">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-mono mb-6 sm:mb-8 flex items-center">
+            <GitMergeIcon size={28} className="mr-3 sm:mr-4 sm:w-8 sm:h-8" />
+            ./Open Source
+          </h2>
+
+          <div
+            className={`${currentTheme.cardBg} p-8 rounded-lg border ${
+              isDark ? "border-cyan-400/60" : "border-blue-400"
+            }`}
+          >
+            <h3 className="text-2xl font-mono mb-2 flex flex-wrap items-baseline gap-x-3">
+              {openSource.name}
+              <span
+                className={`text-base sm:text-lg font-mono ${currentTheme.secondaryText}`}
+              >
+                {openSource.repo}
+              </span>
+            </h3>
+            <p
+              className={`${currentTheme.secondaryText} text-base sm:text-lg mb-1`}
+            >
+              {openSource.role}
+            </p>
+            <p
+              className={`${currentTheme.secondaryText} text-sm sm:text-base mb-4`}
+            >
+              {openSource.period}
+            </p>
+            <p
+              className={`${currentTheme.secondaryText} text-sm sm:text-base mb-4`}
+            >
+              {openSource.summary}
+            </p>
+            <ul
+              className={`space-y-2 ${currentTheme.secondaryText} text-sm sm:text-base mb-4`}
+            >
+              {openSource.highlights.map((h) => (
+                <li key={h} className="flex items-start">
+                  <ArrowRightIcon
+                    size={16}
+                    className={`${currentTheme.text} mr-2 mt-1 shrink-0`}
+                  />
+                  {h}
+                </li>
+              ))}
+            </ul>
+            <div className="flex flex-wrap gap-2 mb-4">
+              {openSource.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className={`text-xs sm:text-sm ${currentTheme.tagBg} ${currentTheme.tagText} px-3 py-1 rounded`}
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+            <div className="flex flex-wrap gap-x-6 gap-y-2">
+              {openSource.links.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`inline-flex items-center text-sm sm:text-base ${currentTheme.hover} transition-colors`}
+                >
+                  <GithubIcon size={18} className="mr-2" />
+                  {link.label}
+                  <ExternalLinkIcon size={18} className="ml-2" />
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </section>
