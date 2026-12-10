@@ -150,20 +150,24 @@ function Book() {
                     >
                       {String(en.no).padStart(2, "0")}
                     </span>
-                    <span className="relative min-w-0 flex-1">
-                      {/* highlighter swipe on the open entry */}
-                      <motion.span
-                        className="absolute -inset-x-1 top-[6px] h-[22px] origin-left rounded-[3px]"
-                        style={{ background: "rgba(255,226,74,0.55)" }}
-                        initial={false}
-                        animate={{ scaleX: on ? 1 : 0 }}
-                        transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-                      />
+                    <span
+                      className={`relative min-w-0 flex-1 text-[19px] leading-[34px] transition-colors sm:text-[21px] ${
+                        on ? "text-black" : "text-black/70 group-hover:text-black"
+                      }`}
+                      style={{ fontFamily: serif }}
+                    >
+                      {/* highlighter swipe on the open entry, across every line of the title */}
                       <span
-                        className={`relative block text-[19px] leading-[34px] transition-colors sm:text-[21px] ${
-                          on ? "text-black" : "text-black/70 group-hover:text-black"
-                        }`}
-                        style={{ fontFamily: serif }}
+                        className="rounded-[3px] px-1 -mx-1"
+                        style={{
+                          backgroundImage: "linear-gradient(rgba(255,226,74,0.55), rgba(255,226,74,0.55))",
+                          backgroundRepeat: "no-repeat",
+                          backgroundPosition: "0 55%",
+                          backgroundSize: on ? "100% 22px" : "0% 22px",
+                          transition: "background-size 0.45s cubic-bezier(0.22, 1, 0.36, 1)",
+                          WebkitBoxDecorationBreak: "clone",
+                          boxDecorationBreak: "clone",
+                        }}
                       >
                         {en.title}
                       </span>
