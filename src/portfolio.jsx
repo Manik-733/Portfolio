@@ -141,7 +141,7 @@ const Portfolio = ({ isDark, setIsDark }) => {
   const experience = [
     {
       company: "SAP",
-      role: "Support Engineer Intern (iXp, BTP Technical Support)",
+      role: "Support Engineer Intern (iXp, Data & Platform)",
       period: "Sep 2025 - May 2026",
       location: "Vancouver, BC · Hybrid",
       summary:
@@ -156,7 +156,7 @@ const Portfolio = ({ isDark, setIsDark }) => {
     },
     {
       company: "AbCellera Biologics Inc.",
-      role: "IT Co-op",
+      role: "Information Technology Intern",
       period: "Jan 2025 - Aug 2025",
       location: "Vancouver, BC · On-site",
       summary:
