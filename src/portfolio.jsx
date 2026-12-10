@@ -112,6 +112,24 @@ const Portfolio = ({ isDark, setIsDark }) => {
       ],
       category: "networking",
     },
+    {
+      title: "Yap (YapMap)",
+      description:
+        "A mobile app for iOS and Android that helps people in the same place, like a café or a campus lounge, start a spontaneous in-person conversation: go live, see who nearby is up for a chat, and say hi. Built as a two-person team project for COMP 2160 Mobile App Development, on a Supabase backend with row-level security and real-time requests and chat.",
+      tags: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
+      links: [
+        { label: "GitHub", href: "https://github.com/SUMMERxKx/YapMap" },
+      ],
+      category: "fullstack",
+    },
+    {
+      title: "MotionLens",
+      description:
+        "A real-time movement analysis tool that runs entirely in the browser. It watches someone exercise through a webcam or video file, measures joint angles, counts reps and compares left and right sides, and the video never leaves the user's computer. Built as a team course project for COMP 3710 Applied Artificial Intelligence, using Google's pretrained MediaPipe Pose Landmarker.",
+      tags: ["TypeScript", "React", "MediaPipe", "Vite", "Tailwind"],
+      links: [],
+      category: "fullstack",
+    },
   ];
 
   const companyLogos = {
@@ -181,7 +199,7 @@ const Portfolio = ({ isDark, setIsDark }) => {
         className={`sticky top-0 z-40 ${currentTheme.bg} border-b ${currentTheme.border} backdrop-blur-sm bg-opacity-95`}
       >
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center py-4">
+          <div className="flex justify-between items-center gap-6 py-4">
             {/* Logo */}
             <div className="flex items-center space-x-2 sm:space-x-3">
               <TerminalIcon size={28} className="sm:w-8 sm:h-8" />
@@ -191,52 +209,52 @@ const Portfolio = ({ isDark, setIsDark }) => {
             </div>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center space-x-8">
+            <nav className="hidden lg:flex items-center space-x-5 xl:space-x-8">
               <Link
                 to="/blog"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 Blog
               </Link>
               <a
                 href="#about"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 About
               </a>
               <a
                 href="#experience"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 Experience
               </a>
               <a
                 href="#projects"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 Projects
               </a>
               <a
                 href="#education"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 Education
               </a>
               <a
                 href="#certifications"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 Certifications
               </a>
               <a
                 href="#skills"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 Skills
               </a>
               <a
                 href="#contact"
-                className={`text-lg ${currentTheme.hover} transition-colors`}
+                className={`text-base xl:text-lg ${currentTheme.hover} transition-colors`}
               >
                 Contact
               </a>
