@@ -148,7 +148,7 @@ const Portfolio = ({ isDark, setIsDark }) => {
       summary:
         "Investigated authentication, authorization, and secure-access issues across enterprise cloud services. Analyzed SSO and SAML authentication issues, worked with RBAC and identity federation, and performed log analysis for authentication failures.",
       details: [
-        "Supported SAP Business Technology Platform (BTP) investigating authentication, authorization, and permissions issues.",
+        "Supported SAP Data & Platform, investigating authentication, authorization, and permissions issues.",
         "Analyzed SSO and SAML authentication issues across enterprise cloud services.",
         "Worked with RBAC and identity federation for secure access control.",
         "Performed log analysis and root-cause investigation for authentication failures and permission misconfigurations.",
@@ -1249,7 +1249,7 @@ const Portfolio = ({ isDark, setIsDark }) => {
                   <span
                     className={`w-4 h-4 ${currentTheme.dot} rounded-full mr-3`}
                   ></span>
-                  SAP BTP
+                  SAP Data &amp; Platform
                 </li>
                 <li className="flex items-center">
                   <span
