@@ -4,7 +4,6 @@ import { ink, signal } from "./tokens.js";
 
 const W = 104; // rendered width of the character, px
 const HOLD_MS = 2600; // how long it stays out, looking around
-const SEEN_KEY = "notebook-peek-seen"; // peeks once per visit
 
 const skin = "#F2C7A5";
 const navy = "#1F2A44";
@@ -103,11 +102,8 @@ export default function Mascot({ anchorRef, onOpen, suppressed }) {
   }, [anchorRef]);
 
   useEffect(() => {
-    if (suppressed || sessionStorage.getItem(SEEN_KEY)) return;
-    const out = setTimeout(() => {
-      setPhase("out");
-      sessionStorage.setItem(SEEN_KEY, "1");
-    }, 3000);
+    if (suppressed) return;
+    const out = setTimeout(() => setPhase("out"), 3000);
     const back = setTimeout(() => setPhase("gone"), 3000 + HOLD_MS + 700);
     return () => {
       clearTimeout(out);
