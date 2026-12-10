@@ -1,6 +1,7 @@
 import React, { useRef, useState } from "react";
 import { motion, useScroll, useSpring, useTransform } from "motion/react";
 import { ink, mono, serif, signal } from "./tokens.js";
+import { TitleText, SubText } from "./Type.jsx";
 
 const URL = "https://www.threatle.com";
 
@@ -52,13 +53,13 @@ export default function Threatle() {
               className="mt-4 text-[clamp(4.5rem,13vw,11rem)] leading-[0.82] tracking-[-0.02em]"
               style={{ fontFamily: serif }}
             >
-              Threatle
+              <TitleText>Threatle</TitleText>
             </h2>
             <p
               className="mt-4 max-w-xl text-[clamp(1.5rem,2.6vw,2.2rem)] italic leading-tight text-black/60"
               style={{ fontFamily: serif }}
             >
-              a free cybersecurity learning platform I designed and built.
+              <SubText>a free cybersecurity learning platform I designed and built.</SubText>
             </p>
           </div>
 

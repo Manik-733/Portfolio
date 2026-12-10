@@ -8,6 +8,7 @@ import {
   useVelocity,
 } from "motion/react";
 import { ink, mono, paper, serif, signal } from "./tokens.js";
+import { TitleText, SubText } from "./Type.jsx";
 
 const STRAP = 230; // resting strap length in px
 const CARD_W = 264;
@@ -220,9 +221,11 @@ export default function BadgeHero() {
             className="mt-6 text-[clamp(4.5rem,13vw,11.5rem)] leading-[0.86] tracking-[-0.02em]"
             style={{ fontFamily: serif }}
           >
-            <Rise delay={0.12}>Manik</Rise>
-            <Rise delay={0.22} className="italic">
-              Singh
+            <Rise delay={0.12}>
+              <TitleText>Manik</TitleText>
+            </Rise>
+            <Rise delay={0.22}>
+              <SubText>Singh</SubText>
             </Rise>
           </h1>
 

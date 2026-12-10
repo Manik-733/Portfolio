@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ink, mono, serif, signal } from "./tokens.js";
+import { TitleText, SubText } from "./Type.jsx";
 
 // From the live site's Giving Back section.
 const givingBack = [
@@ -43,7 +44,7 @@ export function GivingBack() {
               className="mt-3 text-[clamp(2.75rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.02em]"
               style={{ fontFamily: serif }}
             >
-              Off the clock
+              <TitleText>Off the clock</TitleText>
             </h2>
           </div>
           <p className="self-end text-lg text-black/60 lg:max-w-md lg:justify-self-end">
@@ -121,7 +122,7 @@ export function Contact() {
           className="mt-5 text-[clamp(3.6rem,11vw,10rem)] leading-[0.85] tracking-[-0.02em]"
           style={{ fontFamily: serif }}
         >
-          Let&apos;s <span className="italic">talk.</span>
+          <TitleText>Let&apos;s talk.</TitleText>
         </h2>
         <p className="mt-6 max-w-xl text-lg text-white/60">
           Have a role, a project or a question? Email is the fastest way to

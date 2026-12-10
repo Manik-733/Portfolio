@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { animate, motion, useInView, useMotionValue, useTransform } from "motion/react";
 import { mono, serif, signal } from "./tokens.js";
+import { TitleText, SubText } from "./Type.jsx";
 import FixStory from "./FixStory.jsx";
 
 const SEARCH =
@@ -209,13 +210,13 @@ export default function GitGraph() {
                 className="h-[0.8em] w-[0.8em] rounded-[0.18em] border border-black/10 bg-white object-contain"
                 draggable={false}
               />
-              Fleet
+              <TitleText>Fleet</TitleText>
             </h2>
             <p
               className="mt-3 text-[clamp(1.4rem,2.6vw,2rem)] italic leading-tight text-black/55"
               style={{ fontFamily: serif }}
             >
-              contributor to their open-source security repo.
+              <SubText>contributor to their open-source security repo.</SubText>
             </p>
           </div>
 

@@ -1,6 +1,7 @@
 import React, { useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ink, mono, serif, signal } from "./tokens.js";
+import { TitleText, SubText } from "./Type.jsx";
 
 const projects = [
   {
@@ -189,13 +190,13 @@ export default function Folders() {
               className="mt-4 text-[clamp(4rem,10vw,8.5rem)] leading-[0.85] tracking-[-0.02em]"
               style={{ fontFamily: serif }}
             >
-              Projects
+              <TitleText>Projects</TitleText>
             </h2>
             <p
               className="mt-3 text-[clamp(1.6rem,3vw,2.4rem)] italic leading-tight text-black/55"
               style={{ fontFamily: serif }}
             >
-              the rest of the filing cabinet.
+              <SubText>the rest of the filing cabinet.</SubText>
             </p>
           </div>
           <div className="self-end lg:max-w-md lg:justify-self-end">

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { mono, serif, signal } from "./tokens.js";
+import { TitleText, SubText } from "./Type.jsx";
 import CertStrip from "./Stickers.jsx";
 
 // Skills from the live site, regrouped so software and security sit side by side.
@@ -82,13 +83,13 @@ export default function Keycaps() {
               className="mt-3 text-[clamp(2.75rem,5.5vw,4.5rem)] leading-[0.9] tracking-[-0.02em]"
               style={{ fontFamily: serif }}
             >
-              Toolkit
+              <TitleText>Toolkit</TitleText>
             </h2>
             <p
               className="mt-2 text-[clamp(1.25rem,2vw,1.6rem)] italic leading-tight text-black/55"
               style={{ fontFamily: serif }}
             >
-              the keys I reach for.
+              <SubText>the keys I reach for.</SubText>
             </p>
           </div>
           <p className="self-end text-[15px] text-black/60 lg:max-w-md lg:justify-self-end">
