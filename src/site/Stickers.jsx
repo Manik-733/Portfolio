@@ -62,7 +62,7 @@ function EducationCard() {
 // The two certifications plus education; sits at the top of the Toolkit section.
 export default function CertStrip() {
   return (
-    <div id="certifications" className="mb-6 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+    <div id="certifications" className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
       {certs.map((c, i) => (
         <motion.a
           key={c.id}

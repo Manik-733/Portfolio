@@ -6,7 +6,7 @@ import Receipts from "./Receipts.jsx";
 import GitGraph from "./GitGraph.jsx";
 import Folders from "./Folders.jsx";
 import Threatle from "./Threatle.jsx";
-import Keycaps from "./Keycaps.jsx";
+import Credentials from "./Credentials.jsx";
 import { GivingBack, Contact } from "./Closing.jsx";
 import NotebookPopdown from "./Notebook.jsx";
 import Mascot from "./Mascot.jsx";
@@ -41,11 +41,8 @@ export default function Home({ notebook = false }) {
             <a href="#hero" className="whitespace-nowrap">Manik Singh</a>
             <div className="flex items-center gap-5 sm:gap-8">
               <nav className="hidden gap-5 sm:flex sm:gap-8">
-                <a href="#hero" className="hover:underline underline-offset-4">Badge</a>
                 <a href="#experience" className="hover:underline underline-offset-4">Experience</a>
-                <a href="#open-source" className="hover:underline underline-offset-4">Fleet</a>
-                <a href="#threatle" className="hover:underline underline-offset-4">Threatle</a>
-                <a href="#projects" className="hover:underline underline-offset-4">Projects</a>
+                <a href="#threatle" className="hover:underline underline-offset-4">Projects</a>
                 <a href="#contact" className="hover:underline underline-offset-4">Contact</a>
               </nav>
               <button
@@ -65,7 +62,7 @@ export default function Home({ notebook = false }) {
         <GitGraph />
         <Threatle />
         <Folders />
-        <Keycaps />
+        <Credentials />
         <GivingBack />
         <Contact />
 
