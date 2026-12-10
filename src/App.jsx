@@ -1,29 +1,27 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Portfolio from "./portfolio.jsx"; // Add .jsx extension
-import BlogPage from "./BlogPage.jsx"; // Add .jsx extension
-import BlogPost from "./BlogPost.jsx"; // Add .jsx extension
+import React, { useEffect } from "react";
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+import Home from "./site/Home.jsx";
+import PostReader from "./site/PostReader.jsx";
 
+// Start each new page at the top, unless the link points at a section.
+function ScrollToTop() {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    if (!hash) window.scrollTo(0, 0);
+  }, [pathname, hash]);
+  return null;
+}
 
-import { useState } from "react";
-
-const App = () => {
-  const [isDark, setIsDark] = useState(false);
-
-  return (
-    <Router>
-      <Routes>
-        <Route
-          path="/"
-          element={<Portfolio isDark={isDark} setIsDark={setIsDark} />}
-        />
-        <Route
-          path="/blog"
-          element={<BlogPage isDark={isDark} setIsDark={setIsDark} />}
-        />
-        <Route path="/blog/:slug" element={<BlogPost isDark={isDark} setIsDark={setIsDark} />} />
-      </Routes>
-    </Router>
-  );
-};
+const App = () => (
+  <Router>
+    <ScrollToTop />
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/blog" element={<Home notebook />} />
+      <Route path="/blog/:slug" element={<PostReader />} />
+      <Route path="*" element={<Home />} />
+    </Routes>
+  </Router>
+);
 
 export default App;
