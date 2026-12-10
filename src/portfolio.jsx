@@ -175,9 +175,9 @@ const Portfolio = ({ isDark, setIsDark }) => {
     name: "Fleet",
     repo: "fleetdm/fleet",
     role: "Open-Source Contributor",
-    period: "8 merged pull requests · Oct – Dec 2026",
+    period: "Contributing since Oct 2026",
     summary:
-      "8 merged PRs in Fleet's open-source security repo, including a fix for their macOS admin report that was flagging every user as an admin.",
+      "Merged PRs in Fleet's open-source security repo, including a fix for their macOS admin report that was flagging every user as an admin.",
     highlights: [
       'Fixed the "Get local administrator accounts on macOS" report, which was flagging every user as an admin',
       "Added macOS reports for unsigned processes and launch agents in user-writable folders",
@@ -399,7 +399,7 @@ const Portfolio = ({ isDark, setIsDark }) => {
               className={`text-sm sm:text-base lg:text-lg ${currentTheme.secondaryText} max-w-2xl leading-relaxed mx-auto lg:mx-0 mb-6 sm:mb-8`}
             >
               I&apos;m a Computing Science student with experience at SAP and
-              AbCellera and 8 merged PRs in Fleet&apos;s open-source security
+              AbCellera and merged PRs in Fleet&apos;s open-source security
               repo, working across identity, authentication, cloud
               security, and security operations. I like understanding how
               systems fail, automating the repetitive parts, and building
