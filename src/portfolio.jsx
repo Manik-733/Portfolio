@@ -16,6 +16,7 @@ import {
   ExternalLinkIcon,
   ArrowRightIcon,
   GitMergeIcon,
+  HeartHandshakeIcon,
   MenuIcon,
   XIcon,
 } from "lucide-react";
@@ -197,6 +198,34 @@ const Portfolio = ({ isDark, setIsDark }) => {
       },
     ],
   };
+
+  const givingBack = [
+    {
+      org: "youCode @ UBC",
+      role: "Sponsor Mentor, Representing SAP",
+      period: "Apr 2026",
+      location: "Vancouver, BC",
+      description:
+        "Represented SAP as a sponsor mentor at a university hackathon, guiding student teams through technical problem-solving, project development, and implementation.",
+      link: "https://ubcyoucode.com/",
+    },
+    {
+      org: "Special Olympics Canada",
+      role: "Event Team Lead",
+      period: "Feb 2023",
+      location: "Kamloops, BC",
+      description:
+        "Led an event support team responsible for VIP guest assistance, venue coordination, and hospitality during the BC Special Olympics in Kamloops.",
+    },
+    {
+      org: "Thompson Rivers University",
+      role: "Student Mentor, Winter Orientation",
+      period: "Dec 2022",
+      location: "Kamloops, BC",
+      description:
+        "Mentored incoming students during university orientation, assisting with campus navigation, answering questions, and supporting workshops.",
+    },
+  ];
 
   const filters = [
     { name: "all", label: "All Projects" },
@@ -976,6 +1005,74 @@ const Portfolio = ({ isDark, setIsDark }) => {
                 Verify Credential <ExternalLinkIcon size={18} />
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Giving Back Section */}
+      <section
+        id="giving-back"
+        className="py-16 sm:py-24 lg:py-32 px-4 sm:px-6 lg:px-8"
+      >
+        <div className="container mx-auto">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-mono mb-4 sm:mb-6 flex items-center">
+            <HeartHandshakeIcon
+              size={28}
+              className="mr-3 sm:mr-4 sm:w-8 sm:h-8"
+            />
+            ./Giving Back
+          </h2>
+          <p
+            className={`${currentTheme.secondaryText} text-base sm:text-lg max-w-3xl mb-6 sm:mb-8`}
+          >
+            Outside of tech, I try to show up for the communities around me,
+            whether that&apos;s helping students find their footing or helping
+            an event run smoothly.
+          </p>
+
+          <div
+            className={`${
+              isDark ? "bg-slate-900" : "bg-white"
+            } rounded-lg border ${currentTheme.border} divide-y ${
+              isDark ? "divide-cyan-500/20" : "divide-blue-200"
+            }`}
+          >
+            {givingBack.map((item) => (
+              <div key={item.org + item.role} className="p-6 sm:p-8">
+                <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-2">
+                  <h3 className="text-lg sm:text-xl font-mono">
+                    {item.link ? (
+                      <a
+                        href={item.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`inline-flex items-center gap-2 ${currentTheme.hover} transition-colors`}
+                      >
+                        {item.org}
+                        <ExternalLinkIcon size={16} />
+                      </a>
+                    ) : (
+                      item.org
+                    )}
+                  </h3>
+                  <p
+                    className={`${currentTheme.secondaryText} text-sm sm:text-base shrink-0`}
+                  >
+                    {item.period} · {item.location}
+                  </p>
+                </div>
+                <p
+                  className={`${currentTheme.secondaryText} text-base font-semibold mb-2`}
+                >
+                  {item.role}
+                </p>
+                <p
+                  className={`${currentTheme.secondaryText} text-sm sm:text-base`}
+                >
+                  {item.description}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
