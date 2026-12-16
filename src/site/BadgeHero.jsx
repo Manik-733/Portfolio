@@ -36,43 +36,34 @@ function Badge() {
         <span>Class of 2027</span>
       </div>
 
-      <div className="px-5 pb-5 pt-5">
-        <div className="flex items-start gap-4">
-          <img
-            src="/pic1.jpg"
-            alt="Manik Singh"
-            draggable={false}
-            className="h-[92px] w-[78px] rounded-md border border-black/10 object-cover grayscale"
-          />
-          <div className="min-w-0 pt-1">
-            <p
-              className="text-[30px] leading-[0.95]"
-              style={{ fontFamily: serif }}
-            >
-              Manik
-              <br />
-              <span className="italic">Singh</span>
-            </p>
-            <p
-              className="mt-2 text-[10px] uppercase tracking-[0.14em] text-black/55"
-              style={{ fontFamily: mono }}
-            >
-              Computing Science · TRU
-            </p>
-          </div>
-        </div>
+      <div className="px-5 pb-3.5 pt-3.5 text-center">
+        <img
+          src="/img/badge-photo.jpg"
+          alt="Manik Singh"
+          draggable={false}
+          className="mx-auto h-[122px] w-[122px] rounded-lg border border-black/10 object-cover object-[25%_50%]"
+        />
+        <p className="mt-2.5 whitespace-nowrap text-[34px] leading-none" style={{ fontFamily: serif }}>
+          Manik <span className="italic">Singh</span>
+        </p>
+        <p
+          className="mt-1.5 whitespace-nowrap text-[10px] uppercase tracking-[0.14em] text-black/55"
+          style={{ fontFamily: mono }}
+        >
+          Computing Science · TRU
+        </p>
 
         <p
-          className="mt-5 text-[9px] uppercase tracking-[0.22em] text-black/45"
+          className="mt-2.5 text-[9px] uppercase leading-none tracking-[0.22em] text-black/45"
           style={{ fontFamily: mono }}
         >
           Clearance
         </p>
-        <div className="mt-2 flex flex-wrap gap-1.5">
+        <div className="mt-1.5 flex justify-center gap-1.5">
           {["Software", "Security", "Support"].map((c) => (
             <span
               key={c}
-              className="rounded-full border border-black/80 px-2.5 py-0.5 text-[11px]"
+              className="rounded-full border border-black/80 px-2 py-0.5 text-[10px] leading-[14px]"
               style={{ fontFamily: mono }}
             >
               {c}
@@ -80,8 +71,8 @@ function Badge() {
           ))}
         </div>
 
-        <div className="mt-5 flex items-end justify-between border-t border-dashed border-black/20 pt-4">
-          <div className="flex h-8 items-stretch gap-[2px]">
+        <div className="mt-2.5 flex items-end justify-between border-t border-dashed border-black/20 pt-2.5">
+          <div className="flex h-5 items-stretch gap-[2px]">
             {bars.map((w, i) => (
               <span key={i} style={{ width: w, background: ink }} />
             ))}
